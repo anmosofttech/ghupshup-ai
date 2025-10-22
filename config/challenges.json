@@ -1,0 +1,220 @@
+{
+  "daily_challenges": [
+    {
+      "id": "chat_5min",
+      "title": "Chit Chat Master",
+      "description": "Have a 5-minute conversation with any character",
+      "type": "duration",
+      "requirement": 300,
+      "reward": {
+        "xp": 50,
+        "coins": 10
+      },
+      "icon": "💬",
+      "difficulty": "easy"
+    },
+    {
+      "id": "send_10_messages",
+      "title": "Conversation Starter",
+      "description": "Send 10 messages today",
+      "type": "count",
+      "requirement": 10,
+      "reward": {
+        "xp": 30,
+        "coins": 5
+      },
+      "icon": "✉️",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chat_2_characters",
+      "title": "Social Butterfly",
+      "description": "Chat with 2 different characters",
+      "type": "unique_characters",
+      "requirement": 2,
+      "reward": {
+        "xp": 75,
+        "coins": 15
+      },
+      "icon": "🦋",
+      "difficulty": "medium"
+    },
+    {
+      "id": "morning_chat",
+      "title": "Early Bird",
+      "description": "Send a message before 10 AM",
+      "type": "time_based",
+      "requirement": 10,
+      "reward": {
+        "xp": 40,
+        "coins": 8
+      },
+      "icon": "🌅",
+      "difficulty": "easy"
+    },
+    {
+      "id": "streak_3_days",
+      "title": "Consistent Chatter",
+      "description": "Maintain a 3-day streak",
+      "type": "streak",
+      "requirement": 3,
+      "reward": {
+        "xp": 100,
+        "coins": 25
+      },
+      "icon": "🔥",
+      "difficulty": "medium"
+    },
+    {
+      "id": "try_new_accent",
+      "title": "Cultural Explorer",
+      "description": "Chat with a character of a new accent",
+      "type": "accent_discovery",
+      "requirement": 1,
+      "reward": {
+        "xp": 60,
+        "coins": 12
+      },
+      "icon": "🌏",
+      "difficulty": "medium"
+    },
+    {
+      "id": "long_conversation",
+      "title": "Deep Thinker",
+      "description": "Have a conversation with 20+ messages",
+      "type": "count",
+      "requirement": 20,
+      "reward": {
+        "xp": 120,
+        "coins": 20
+      },
+      "icon": "🧠",
+      "difficulty": "hard"
+    },
+    {
+      "id": "night_owl",
+      "title": "Night Owl",
+      "description": "Send a message after 10 PM",
+      "type": "time_based",
+      "requirement": 22,
+      "reward": {
+        "xp": 40,
+        "coins": 8
+      },
+      "icon": "🦉",
+      "difficulty": "easy"
+    },
+    {
+      "id": "weekend_warrior",
+      "title": "Weekend Warrior",
+      "description": "Chat on Saturday or Sunday",
+      "type": "day_based",
+      "requirement": "weekend",
+      "reward": {
+        "xp": 50,
+        "coins": 10
+      },
+      "icon": "🎉",
+      "difficulty": "easy"
+    },
+    {
+      "id": "share_fact",
+      "title": "Show & Tell",
+      "description": "Share a personal fact with a character",
+      "type": "memory_trigger",
+      "requirement": 1,
+      "reward": {
+        "xp": 80,
+        "coins": 15
+      },
+      "icon": "💝",
+      "difficulty": "medium"
+    }
+  ],
+  "weekly_challenges": [
+    {
+      "id": "chat_5_different",
+      "title": "Diverse Connections",
+      "description": "Chat with 5 different characters this week",
+      "type": "unique_characters",
+      "requirement": 5,
+      "reward": {
+        "xp": 200,
+        "coins": 50
+      },
+      "icon": "🌈",
+      "difficulty": "hard"
+    },
+    {
+      "id": "perfect_week",
+      "title": "Perfect Week",
+      "description": "Chat every day for 7 days straight",
+      "type": "streak",
+      "requirement": 7,
+      "reward": {
+        "xp": 300,
+        "coins": 75
+      },
+      "icon": "⭐",
+      "difficulty": "hard"
+    },
+    {
+      "id": "explore_all_accents",
+      "title": "Polyglot",
+      "description": "Chat with characters from all accent types",
+      "type": "accent_discovery",
+      "requirement": 5,
+      "reward": {
+        "xp": 250,
+        "coins": 60
+      },
+      "icon": "🗣️",
+      "difficulty": "hard"
+    }
+  ],
+  "special_challenges": [
+    {
+      "id": "first_chat",
+      "title": "Breaking the Ice",
+      "description": "Complete your first conversation",
+      "type": "milestone",
+      "requirement": 1,
+      "reward": {
+        "xp": 100,
+        "coins": 20
+      },
+      "icon": "🎊",
+      "difficulty": "tutorial",
+      "oneTime": true
+    },
+    {
+      "id": "level_5",
+      "title": "Rising Star",
+      "description": "Reach level 5",
+      "type": "milestone",
+      "requirement": 5,
+      "reward": {
+        "xp": 0,
+        "coins": 50
+      },
+      "icon": "⭐",
+      "difficulty": "milestone",
+      "oneTime": true
+    },
+    {
+      "id": "level_10",
+      "title": "Conversation Expert",
+      "description": "Reach level 10",
+      "type": "milestone",
+      "requirement": 10,
+      "reward": {
+        "xp": 0,
+        "coins": 100
+      },
+      "icon": "💎",
+      "difficulty": "milestone",
+      "oneTime": true
+    }
+  ]
+}
+
